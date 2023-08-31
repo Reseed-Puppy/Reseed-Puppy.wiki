@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 项目概览
 
 欢迎使用 Reseed-Puppy，这是一个去中心化的 PT 辅种平台。
@@ -23,3 +24,6 @@
 - 错误日志：（网页上显示的日志、系统内获取的日志）
 
 > 辅种详细日志可进入容器内部，访问 `/reseed-puppy/python/log/reseed.log` 获取
+=======
+Welcome to the Reseed-Puppy wiki!
+>>>>>>> cee249fd50b754bf5b509e27eb3cbd1c34351b5c
