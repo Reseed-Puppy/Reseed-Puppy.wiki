@@ -8,7 +8,7 @@
 
 # 快速开始
 
-通过 docker 可以直接运行项目，通过 IP:1919/admin 体验项目配置页面，如需运行辅种任务、保留配置，请参考[安装指引](./安装指引)进行部署
+通过 docker 可以直接运行项目，通过 IP:1919 体验项目配置页面，如需运行辅种任务、保留配置，请参考[安装指引](./安装指引)进行部署
 `docker run -d --name=reseed-puppy -p 1919:1919 szzhoubanxian/reseed-puppy:latest`
 
 # 问题反馈
